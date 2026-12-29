@@ -1,0 +1,48 @@
+
+export const initialCustomers = [
+  {
+    id: 1,
+    name: "Rahul Sharma",
+    email: "rahul@example.com",
+    phone: "9876543210",
+    company: "Tech Solutions",
+    status: "Active",
+    joinedAt: "2026-12-20",
+  },
+  {
+    id: 2,
+    name: "Priya Mehta",
+    email: "priya@example.com",
+    phone: "9876543211",
+    company: "Digital World",
+    status: "Active",
+    joinedAt: "2026-12-21",
+  },
+  {
+    id: 3,
+    name: "Karan Joshi",
+    email: "karan@example.com",
+    phone: "9876543212",
+    company: "Creative Systems",
+    status: "Active",
+    joinedAt: "2026-12-22",
+  },
+  {
+    id: 4,
+    name: "Sneha Desai",
+    email: "sneha@example.com",
+    phone: "9876543213",
+    company: "Business Hub",
+    status: "Active",
+    joinedAt: "2026-12-23",
+  },
+  {
+    id: 5,
+    name: "Arjun Patel",
+    email: "arjun@example.com",
+    phone: "9876543214",
+    company: "Smart Technologies",
+    status: "Active",
+    joinedAt: "2026-12-24",
+  },
+];
