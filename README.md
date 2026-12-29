@@ -1,16 +1,131 @@
-# React + Vite
+# SupportPro – Tech Support Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive Tech Support Management System built with React to help manage support tickets, customers, agents, live chat, knowledge base articles, feedback, and reports.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Dashboard:** Overview of tickets, customers, agents, and support performance.
+- **Ticket Management:** Create, view, update, delete, search, filter, and assign support tickets.
+- **Customer Management:** Manage customer records and view ticket history.
+- **Agent Management:** Add, edit, search, and manage support agents.
+- **Live Chat:** Simulated real-time customer-agent conversations.
+- **Knowledge Base:** Search and browse helpful support articles.
+- **Ticket Analytics:** Visualize ticket statistics using charts.
+- **Feedback & Surveys:** Collect customer ratings and monitor satisfaction.
+- **Reports:** View report summaries, export CSV files, and print or save reports as PDF.
+- **Authentication:** Simulated login and registration with Admin, Agent, and Customer roles.
+- **Responsive Design:** Optimized for desktop, laptop, tablet, and mobile screens.
+- **Local Storage:** Saves application data in the browser.
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- Vite
+- JavaScript (ES6+)
+- Bootstrap 5
+- CSS3
+- React Router
+- Lucide React
+- Chart.js
+- React Chart.js 2
+- Browser Local Storage
 
-## Expanding the ESLint configuration
+## 💻 Installation and Setup
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+- Node.js
+- npm
+- Git
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/np212000/SupportPro
+```
+
+### 2. Navigate to the project directory
+
+```bash
+cd SupportPro
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+### 5. Create production build
+
+```bash
+npm run build
+```
+
+## 🔐 Demo Login Credentials
+
+| Role | Email | Password |
+|---|---|---|
+| Admin | admin@supportpro.com | Admin123 |
+| Agent | agent@supportpro.com | Agent123 |
+| Customer | customer@supportpro.com | Customer123 |
+
+**Note:** This project uses simulated authentication and browser local storage for demonstration purposes. It is not intended for production authentication or secure storage of passwords.
+
+## 📱 Responsive Design
+
+SupportPro has been tested at the following viewport widths:
+
+- Desktop: 1440px
+- Laptop: 1024px
+- Tablet: 768px
+- Mobile L: 425px
+- Mobile M: 375px
+- Mobile S: 320px
+
+## 📂 Project Structure
+
+```text
+SupportPro/
+├── public/
+├── src/
+│   ├── components/
+│   ├── context/
+│   ├── data/
+│   ├── layout/
+│   ├── pages/
+│   ├── styles/
+│   ├── utils/
+│   ├── App.jsx
+│   └── main.jsx
+├── index.html
+├── package.json
+└── README.md
+```
+
+## 👨‍💻 Project Information
+
+**Project:** Tech Support Management System – SupportPro  
+**Project Code:** DAS-SW-004  
+**Category:** Web Development  
+**Type:** Frontend Application
+
+## 📌 Future Improvements
+
+- Backend API integration
+- Database integration
+- Secure authentication
+- Real-time chat functionality
+- Email notifications
+
+## 📄 License
+
+This project was developed as part of a web development internship assignment.
+
+### Author
+Namrata Ponda
