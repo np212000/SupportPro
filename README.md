@@ -165,6 +165,7 @@ SupportPro/
 ## 📄 License
 
 This project was developed as part of a web development internship assignment.
+https://www.freeinternships.in/blog/
 
 ### Author
 Namrata Ponda
