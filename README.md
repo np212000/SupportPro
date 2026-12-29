@@ -126,6 +126,42 @@ SupportPro/
 - Real-time chat functionality
 - Email notifications
 
+### ScreenShots
+
+
+## Register Page
+![Register](screenshots/register.png)
+
+## Login Page
+![Login](screenshots/login.png)
+
+## Dashboard
+![Dashboard](screenshots/Dashboard.png)
+
+## Tickets Page
+![Tickets](screenshots/Tickets.png)
+
+## Customers Page
+![Customers](screenshots/Customers.png)
+
+## Agents Page
+![Agents](screenshots/Agents.png)
+
+## Live Chat Page
+![Live_chat](screenshots/Live_chat.png)
+
+## Analytics Page
+![Analytics](screenshots/Analytics.png)
+
+## Knowledge Base Page
+![Knowledge_base](screenshots/Knowledge_base.png)
+
+## Feedback Page
+![Feedback](screenshots/Feedback.png)
+
+## Reports Page
+![Reports](screenshots/Reports.png)
+
 ## 📄 License
 
 This project was developed as part of a web development internship assignment.
