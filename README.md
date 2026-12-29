@@ -130,7 +130,7 @@ SupportPro/
 
 
 ## Register Page
-![Register](screenshots/register.png)
+![Register](screenshots/Register.png)
 
 ## Login Page
 ![Login](screenshots/login.png)
